@@ -1,0 +1,3 @@
+{"owner":"friend","bedtime":"23:00",
+ "calendar":[{"time":"09:30","what":"team stand-up"},{"time":"13:00","what":"lunch with Sam"},{"time":"18:00","what":"water the plants"}],
+ "note":"Sample calendar. Edit app/content/household.json."}

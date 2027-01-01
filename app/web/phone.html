@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes"><title>Lamp remote</title><link rel="icon" href="data:,">
+<style>
+body{margin:0;padding:16px;background:#14161b;color:#eee;font:17px -apple-system,system-ui,sans-serif}
+h2{font-size:14px;color:#9aa0ab;margin:18px 0 8px;text-transform:uppercase}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+button,label.b,input[type=text]{font:inherit;color:inherit;background:#2b2f39;border:1px solid #3a3f4b;border-radius:12px;padding:14px 10px;text-align:center}
+button.on{background:#e8862b;color:#111}
+input[type=text]{text-align:left;width:100%;box-sizing:border-box}
+input[type=range]{width:100%}
+#now{font-size:20px;margin:6px 0}
+#feed div{background:#1d2027;border-radius:10px;padding:8px 10px;margin:6px 0;font-size:15px}
+#tap{width:100%;padding:28px;font-size:20px}
+</style></head><body>
+<div id="now">Connecting…</div>
+<h2>Music</h2><div class="g" id="tracks"></div>
+<div class="g" style="margin-top:8px"><button data-m='{"next":true}'>⏭ Next</button><button data-m='{"stop":true}'>⏹ Stop</button></div>
+<h2>Volume (lamp)</h2><input type="range" id="volume" min="0" max="1" step="0.05" value="0.7">
+<h2>My songs</h2><label class="b" style="display:block">Send a song from this iPhone<input type="file" id="file" accept="audio/*" hidden></label><div class="g" id="songs" style="margin-top:8px"></div>
+<h2>Music playing somewhere else?</h2><button id="tap">Tap on the beat</button>
+<h2>Dance and lights</h2><div class="g">
+<button data-a='{"name":"dance","style":"groove"}'>Dance</button><button data-a='{"name":"dance","style":"jazz"}'>Jazz</button>
+<button data-a='{"name":"light_show","show":"party"}'>Party light</button><button data-a='{"name":"light_scene","scene":"reading"}'>Reading light</button>
+<button data-a='{"name":"move","move":"happy_wiggle"}'>Wiggle</button><button data-a='{"name":"stop"}'>Stop all</button></div>
+<h2>Talk to it</h2><form id="say"><input type="text" id="text" placeholder="Type or use the keyboard mic"></form><div id="feed"></div>
+<script>
+const $ = id => document.getElementById(id), code = location.hash.slice(1);
+const head = type => ({ 'X-Token': code, 'Content-Type': type });
+const send = body => fetch('/cmd', { method: 'POST', headers: head('application/json'), body: JSON.stringify(body) });
+document.querySelectorAll('[data-m]').forEach(b => b.onclick = () => send({ music: JSON.parse(b.dataset.m) }));
+document.querySelectorAll('[data-a]').forEach(b => b.onclick = () => send({ act: JSON.parse(b.dataset.a) }));
+$('volume').onchange = e => send({ music: { volume: +e.target.value } });
+$('say').onsubmit = e => { e.preventDefault(); if ($('text').value.trim()) send({ text: $('text').value }); $('text').value = ''; };
+let taps = [];
+$('tap').onclick = () => {
+  const t = performance.now();
+  taps = taps.filter(x => t - x < 3000); taps.push(t);
+  if (taps.length >= 4) { const beat = (t - taps[0]) / (taps.length - 1) / 1000; send({ music: { tap: beat } }); $('tap').textContent = `Dancing at ${Math.round(60 / beat)} bpm`; }
+  else $('tap').textContent = 'Keep tapping…';
+};
+$('file').onchange = async () => {
+  const f = $('file').files[0]; if (!f) return;
+  $('now').textContent = 'Sending…';
+  const r = await fetch('/song', { method: 'POST', headers: { ...head('application/octet-stream'), 'X-Name': encodeURIComponent(f.name) }, body: f });
+  if (!r.ok) alert(await r.text());
+};
+const list = (el, items, key) => {
+  if (el.dataset.v !== key) { el.dataset.v = key; el.replaceChildren(...items.map(([label, id]) => Object.assign(document.createElement('button'), { textContent: label, onclick: () => send({ music: { play: id } }) }))); }
+};
+async function poll() {
+  try {
+    const r = await fetch('/remote', { headers: { 'X-Token': code } });
+    if (!r.ok) $('now').textContent = 'Wrong code: scan the QR code on the Mac again.';
+    else {
+      const s = await r.json();
+      $('now').textContent = s.player ? '♪ ' + s.player.title : 'Connected to the lamp';
+      list($('tracks'), s.tracks.map(t => [t.title, t.id]), 'tracks');
+      list($('songs'), s.songs.map(n => [n.replace(/\.\w+$/, ''), n]), s.songs.join());
+      $('feed').replaceChildren(...s.feed.slice(-5).reverse().map(f => Object.assign(document.createElement('div'), { textContent: `${f.who}: ${f.text}` })));
+    }
+  } catch { $('now').textContent = 'Cannot reach the lamp. Same Wi-Fi?'; }
+  setTimeout(poll, 1000);
+}
+poll();
+</script></body></html>

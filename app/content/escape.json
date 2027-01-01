@@ -1,0 +1,5 @@
+[
+ {"clue":"I have keys but open no door. I have space but no room. Find me on the desk and name me.","a":["keyboard"],"spot":"keyboard","hint":"You type on it."},
+ {"clue":"I hold your morning, hot and dark, and wear a ring where I have been. What am I?","a":["mug","cup"],"spot":"mug","hint":"You drink from it."},
+ {"clue":"The last lock is a number: my joints, times the letters in the word LAMP.","a":["20","twenty"],"spot":"book","hint":"Five joints. Four letters."}
+]

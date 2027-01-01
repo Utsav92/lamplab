@@ -1,0 +1,9 @@
+{"title":"Lights up: the entrance","cues":[
+ {"after":0,"light":"off","move":"sleepy"},
+ {"after":3,"say":"...is this thing on?","move":"shy","light":[255,120,40]},
+ {"after":3,"say":"Oh! There are PEOPLE.","move":"startle","show":"party"},
+ {"after":3,"say":"Ladies and gentlemen, the brightest mind in the room. Literally.","move":"point_up","light":[255,255,255]},
+ {"after":5,"say":"Hit it!","move":"dance:hype","show":"party"},
+ {"after":9,"say":"Thank you, thank you. I'll be here all night. I can't leave. I'm bolted to the desk.","move":"bow","light":[255,180,90]},
+ {"after":6,"move":"happy_wiggle","show":"rainbow"}
+]}

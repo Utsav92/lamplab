@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LampLab</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="labels"></div>
+
+<header>
+  <strong>LampLab</strong>
+  <nav>
+    <button data-tab="explore" class="on">Explode</button>
+    <button data-tab="assemble">Assemble</button>
+    <button data-tab="wiring">Wiring</button>
+    <button data-tab="play">Play (RL)</button>
+    <button data-tab="live">Live</button>
+    <button data-tab="studio">Studio</button>
+  </nav>
+</header>
+
+<aside id="left">
+  <section data-panel="explore">
+    <label class="row">Exploded <input id="explode" type="range" min="0" max="1" step="0.001" value="0"></label>
+    <div class="row"><button id="explodeGo">Explode</button><button id="implodeGo">Put together</button></div>
+    <label class="check"><input type="checkbox" id="xray"> See-through shells</label>
+    <label class="check"><input type="checkbox" id="names"> Part labels</label>
+    <p class="hint">Click a part to inspect it. Drag a part to pull it off; drop it near its place and it snaps back.</p>
+    <div class="row"><button id="scatter">Scatter all (build it yourself)</button><button id="refit">Refit all</button></div>
+    <p id="progress" class="hint"></p>
+  </section>
+  <section data-panel="assemble" hidden>
+    <div id="stepNo"></div>
+    <h2 id="stepTitle"></h2>
+    <p id="stepText"></p>
+    <div class="row"><button id="prev">◀ Back</button><button id="next">Next ▶</button></div>
+    <div class="row"><button id="playBuild">Assemble all</button><button id="playTear">Disassemble all</button></div>
+    <ol id="steps"></ol>
+  </section>
+  <section data-panel="wiring" hidden>
+    <p class="hint">From the upstream wiring and power notes (v1 wiring, OrangePi 4 Pro header pins). Click a row to light up both ends.</p>
+    <ul id="wires"></ul>
+  </section>
+  <section data-panel="play" hidden>
+    <div class="row seg"><button id="look" class="on">Look at the ball</button><button id="reach">Reach the ball</button></div>
+    <div class="row seg"><button id="ai" class="on">AI policy</button><button id="manual">Manual</button></div>
+    <div class="stat"><span id="metricName">Aim error</span><b id="metric">–</b></div>
+    <div class="row"><button id="rand">New target</button><button id="orbit">Moving target</button></div>
+    <div class="row"><button id="push">Shove it</button><button id="home">Home</button></div>
+    <p class="hint">Drag the orange ball to move it. Hold Shift while dragging to raise or lower it.</p>
+    <div id="joints"></div>
+    <label class="row">Light <input type="color" id="ring" value="#ffd27a"></label>
+    <p class="hint">Picture at lower right: what the head camera sees.</p>
+  </section>
+</aside>
+
+<aside id="right">
+  <section id="info" hidden>
+    <h2 id="pName"></h2>
+    <p id="pTag"></p>
+    <p id="pDesc"></p>
+    <dl><dt>Size</dt><dd id="pSize"></dd><dt>Mass (est.)</dt><dd id="pMass"></dd><dt>Assembly step</dt><dd id="pStep"></dd></dl>
+    <div class="row"><button id="focus">Show only this</button><button id="pull">Pull off / refit</button></div>
+  </section>
+  <section>
+    <input id="search" type="search" placeholder="Find a part…">
+    <ul id="list"></ul>
+    <a href="/build/bom.csv" download>Download parts list (CSV)</a>
+  </section>
+</aside>
+
+<aside id="chat" hidden>
+  <section>
+    <div class="row"><select id="chatLang" title="Language of the lamp's own lines"></select><label class="check"><input type="checkbox" id="voiceOn" checked> voice</label></div>
+    <p class="hint">Brain: <span id="brain">…</span></p>
+    <div class="row"><button type="button" id="soundBtn">🔇 Sound is off: click to turn on</button></div>
+    <ul id="log"></ul>
+    <form id="say" class="row"><input id="sayText" placeholder="Talk to the lamp, in any language" autocomplete="off"><button>Send</button></form>
+    <div class="row"><button type="button" id="talk">🎙 Talk (click to start and stop)</button></div>
+  </section>
+</aside>
+
+<div id="camLabel" hidden>Head camera</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

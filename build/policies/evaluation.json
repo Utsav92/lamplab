@@ -1,0 +1,42 @@
+{
+  "success_means": {
+    "look": "aim error under 5 degrees at 6 s",
+    "reach": "within 30 mm at 6 s"
+  },
+  "look": {
+    "nominal_physics": {
+      "episodes": 200,
+      "success_rate": 0.985,
+      "median_final_error_deg": 0.12,
+      "p90_final_error_deg": 0.25,
+      "median_seconds_to_target": 0.28,
+      "episodes_with_contact": 0.04
+    },
+    "randomised_physics": {
+      "episodes": 200,
+      "success_rate": 1.0,
+      "median_final_error_deg": 0.27,
+      "p90_final_error_deg": 0.47,
+      "median_seconds_to_target": 0.28,
+      "episodes_with_contact": 0.01
+    }
+  },
+  "reach": {
+    "nominal_physics": {
+      "episodes": 200,
+      "success_rate": 0.98,
+      "median_final_error_mm": 1.07,
+      "p90_final_error_mm": 2.42,
+      "median_seconds_to_target": 0.4,
+      "episodes_with_contact": 0.055
+    },
+    "randomised_physics": {
+      "episodes": 200,
+      "success_rate": 0.985,
+      "median_final_error_mm": 1.11,
+      "p90_final_error_mm": 2.3,
+      "median_seconds_to_target": 0.4,
+      "episodes_with_contact": 0.095
+    }
+  }
+}

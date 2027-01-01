@@ -1,0 +1,1058 @@
+{
+ "steps": [
+  {
+   "title": "Base shell",
+   "text": "Start with the printed base shell, open side down on a soft cloth."
+  },
+  {
+   "title": "Base yaw servo",
+   "text": "Seat servo ID 1 in the middle of the base. Set its ID and centre it before mounting."
+  },
+  {
+   "title": "Compute and drive boards",
+   "text": "Mount the Orange Pi 4 Pro, the bus servo adapter and the amplifier on their standoffs."
+  },
+  {
+   "title": "Ports and power",
+   "text": "Fit the 12 V DC jack, USB-C, the RJ45 extender and the 12 V to 5 V buck converter."
+  },
+  {
+   "title": "Controls and audio",
+   "text": "Add speakers, USB microphones, buttons, privacy switch, touch controller and fan."
+  },
+  {
+   "title": "Turntable",
+   "text": "Thrust bearing first, then the swivel onto the yaw servo horn."
+  },
+  {
+   "title": "Shoulder",
+   "text": "Servo ID 2 into the swivel, two 6804 bearings, then the lower arm."
+  },
+  {
+   "title": "Elbow",
+   "text": "Servo ID 3 and two 6804 bearings, then the upper arm."
+  },
+  {
+   "title": "Wrist pitch",
+   "text": "Servo ID 4 and its cap at the top of the upper arm."
+  },
+  {
+   "title": "Neck",
+   "text": "U bracket and neck shell onto the wrist pitch horn."
+  },
+  {
+   "title": "Head and roll",
+   "text": "Servo ID 5, then the printed shade."
+  },
+  {
+   "title": "Head electronics",
+   "text": "LED ring, camera board, diffuser and the touch pads. Route wires through the neck."
+  },
+  {
+   "title": "Close up",
+   "text": "Daisy-chain the servo bus, smoke test, then screw on the base cap."
+  }
+ ],
+ "parts": [
+  {
+   "id": "base_shell",
+   "name": "Base shell",
+   "category": "printed",
+   "link": "base",
+   "step": 0,
+   "explode": [
+    0,
+    -90,
+    0
+   ],
+   "mass": 260,
+   "desc": "3D printed body of the base with speaker grilles.",
+   "modelled": false,
+   "center": [
+    0.1,
+    32.7,
+    -0.1
+   ],
+   "size": [
+    182.8,
+    52.8,
+    182.8
+   ]
+  },
+  {
+   "id": "base_cap",
+   "name": "Base cap",
+   "category": "printed",
+   "link": "base",
+   "step": 12,
+   "explode": [
+    0,
+    -190,
+    0
+   ],
+   "mass": 110,
+   "desc": "Bottom lid of the base.",
+   "modelled": false,
+   "center": [
+    0.0,
+    6.2,
+    -0.1
+   ],
+   "size": [
+    177.3,
+    11.7,
+    177.3
+   ]
+  },
+  {
+   "id": "servo1",
+   "name": "Servo 1: base yaw (STS3215)",
+   "category": "actuator",
+   "link": "base",
+   "step": 1,
+   "explode": [
+    0,
+    20,
+    0
+   ],
+   "mass": 55,
+   "desc": "Feetech STS3215 serial bus servo, about 30 kg\u00b7cm at 12 V, 4096 counts per turn.",
+   "modelled": false,
+   "center": [
+    12.5,
+    31.7,
+    -0.1
+   ],
+   "size": [
+    45.4,
+    39.6,
+    24.8
+   ]
+  },
+  {
+   "id": "sbc",
+   "name": "Orange Pi 4 Pro",
+   "category": "electronics",
+   "link": "base",
+   "step": 2,
+   "explode": [
+    87.0,
+    55,
+    -275.5
+   ],
+   "mass": 75,
+   "desc": "Single board computer (4 or 6 GB). Runs the senses, the brain and the servo bus.",
+   "modelled": false,
+   "center": [
+    23.4,
+    35.6,
+    -54.7
+   ],
+   "size": [
+    93.9,
+    23.1,
+    58.1
+   ]
+  },
+  {
+   "id": "servo_board",
+   "name": "Bus Servo Adapter (A)",
+   "category": "electronics",
+   "link": "base",
+   "step": 2,
+   "explode": [
+    290.0,
+    45,
+    130.5
+   ],
+   "mass": 18,
+   "desc": "Waveshare USB to TTL servo bus board. Drives all five servos in a daisy chain.",
+   "modelled": false,
+   "center": [
+    50.2,
+    41.7,
+    50.0
+   ],
+   "size": [
+    42.0,
+    14.6,
+    33.8
+   ]
+  },
+  {
+   "id": "amp",
+   "name": "PAM8610 stereo amplifier",
+   "category": "electronics",
+   "link": "base",
+   "step": 2,
+   "explode": [
+    -275.5,
+    45,
+    -145.0
+   ],
+   "mass": 15,
+   "desc": "Class D audio amplifier, fed from 12 V.",
+   "modelled": false,
+   "center": [
+    -58.0,
+    48.7,
+    -0.0
+   ],
+   "size": [
+    25.0,
+    3.0,
+    30.0
+   ]
+  },
+  {
+   "id": "dc_jack",
+   "name": "12 V DC jack",
+   "category": "electronics",
+   "link": "base",
+   "step": 3,
+   "explode": [
+    -275.5,
+    0,
+    0.0
+   ],
+   "mass": 6,
+   "desc": "Barrel jack for the 12 V 5 A adapter.",
+   "modelled": false,
+   "center": [
+    -80.9,
+    24.6,
+    -0.1
+   ],
+   "size": [
+    18.0,
+    10.0,
+    10.0
+   ]
+  },
+  {
+   "id": "usb_c",
+   "name": "USB-C socket",
+   "category": "electronics",
+   "link": "base",
+   "step": 3,
+   "explode": [
+    -275.5,
+    0,
+    -116.0
+   ],
+   "mass": 4,
+   "desc": "Panel mounted USB-C.",
+   "modelled": false,
+   "center": [
+    -82.5,
+    24.6,
+    -35.2
+   ],
+   "size": [
+    15.0,
+    14.0,
+    13.9
+   ]
+  },
+  {
+   "id": "rj45",
+   "name": "RJ45 extender",
+   "category": "electronics",
+   "link": "base",
+   "step": 3,
+   "explode": [
+    -275.5,
+    0,
+    130.5
+   ],
+   "mass": 30,
+   "desc": "Brings the Ethernet port to the outside of the base.",
+   "modelled": false,
+   "center": [
+    -62.1,
+    24.5,
+    35.1
+   ],
+   "size": [
+    51.8,
+    22.2,
+    36.9
+   ]
+  },
+  {
+   "id": "button_user",
+   "name": "User button",
+   "category": "electronics",
+   "link": "base",
+   "step": 4,
+   "explode": [
+    304.5,
+    30,
+    0.0
+   ],
+   "mass": 3,
+   "desc": "Primary 6 mm button, header pin 35.",
+   "modelled": false,
+   "center": [
+    64.6,
+    52.3,
+    -0.1
+   ],
+   "size": [
+    10.0,
+    15.5,
+    13.9
+   ]
+  },
+  {
+   "id": "thrust_bearing",
+   "name": "Thrust bearing AXK4565",
+   "category": "bearing",
+   "link": "base",
+   "step": 5,
+   "explode": [
+    0,
+    75,
+    0
+   ],
+   "mass": 25,
+   "desc": "Carries the weight of the arm so the yaw servo only has to turn it.",
+   "modelled": false,
+   "center": [
+    0.0,
+    52.5,
+    -0.1
+   ],
+   "size": [
+    65.0,
+    5.0,
+    65.0
+   ]
+  },
+  {
+   "id": "swivel",
+   "name": "Swivel turntable",
+   "category": "printed",
+   "link": "swivel",
+   "step": 5,
+   "explode": [
+    0,
+    110,
+    0
+   ],
+   "mass": 90,
+   "desc": "Turns about the base yaw axis and holds the shoulder servo.",
+   "modelled": false,
+   "center": [
+    0.0,
+    82.8,
+    -0.0
+   ],
+   "size": [
+    78.2,
+    65.6,
+    78.2
+   ]
+  },
+  {
+   "id": "servo2",
+   "name": "Servo 2: shoulder (STS3215)",
+   "category": "actuator",
+   "link": "swivel",
+   "step": 6,
+   "explode": [
+    0,
+    115,
+    150
+   ],
+   "mass": 55,
+   "desc": "Shoulder pitch.",
+   "modelled": false,
+   "center": [
+    0.0,
+    84.6,
+    -0.3
+   ],
+   "size": [
+    24.7,
+    45.2,
+    37.5
+   ]
+  },
+  {
+   "id": "bearing_shoulder",
+   "name": "Shoulder bearings 6804 \u00d72",
+   "category": "bearing",
+   "link": "swivel",
+   "step": 6,
+   "explode": [
+    0,
+    115,
+    -130
+   ],
+   "mass": 36,
+   "desc": "20\u00d732\u00d77 mm ball bearings either side of the shoulder.",
+   "modelled": false,
+   "center": [
+    0.0,
+    97.1,
+    -0.1
+   ],
+   "size": [
+    32.0,
+    32.0,
+    49.6
+   ]
+  },
+  {
+   "id": "lower_arm",
+   "name": "Lower arm",
+   "category": "printed",
+   "link": "lower_arm",
+   "step": 6,
+   "explode": [
+    -70,
+    170,
+    0
+   ],
+   "mass": 85,
+   "desc": "First arm link, shoulder to elbow.",
+   "modelled": false,
+   "center": [
+    -47.5,
+    146.4,
+    -0.1
+   ],
+   "size": [
+    143.7,
+    147.2,
+    61.0
+   ]
+  },
+  {
+   "id": "servo3",
+   "name": "Servo 3: elbow (STS3215)",
+   "category": "actuator",
+   "link": "upper_arm",
+   "step": 7,
+   "explode": [
+    -150,
+    190,
+    150
+   ],
+   "mass": 55,
+   "desc": "Elbow pitch.",
+   "modelled": false,
+   "center": [
+    -85.3,
+    204.6,
+    -0.3
+   ],
+   "size": [
+    47.4,
+    46.0,
+    37.5
+   ]
+  },
+  {
+   "id": "bearing_elbow",
+   "name": "Elbow bearings 6804 \u00d72",
+   "category": "bearing",
+   "link": "upper_arm",
+   "step": 7,
+   "explode": [
+    -150,
+    190,
+    -130
+   ],
+   "mass": 36,
+   "desc": "20\u00d732\u00d77 mm ball bearings either side of the elbow.",
+   "modelled": false,
+   "center": [
+    -95.1,
+    195.8,
+    -0.1
+   ],
+   "size": [
+    32.0,
+    31.9,
+    49.6
+   ]
+  },
+  {
+   "id": "upper_arm",
+   "name": "Upper arm",
+   "category": "printed",
+   "link": "upper_arm",
+   "step": 7,
+   "explode": [
+    -60,
+    255,
+    0
+   ],
+   "mass": 80,
+   "desc": "Second arm link, elbow to wrist.",
+   "modelled": false,
+   "center": [
+    -54.4,
+    232.0,
+    -0.1
+   ],
+   "size": [
+    122.2,
+    114.9,
+    50.0
+   ]
+  },
+  {
+   "id": "servo4",
+   "name": "Servo 4: wrist pitch (STS3215)",
+   "category": "actuator",
+   "link": "upper_arm",
+   "step": 8,
+   "explode": [
+    -40,
+    270,
+    150
+   ],
+   "mass": 55,
+   "desc": "Nods the head.",
+   "modelled": false,
+   "center": [
+    -32.1,
+    252.9,
+    -0.3
+   ],
+   "size": [
+    47.4,
+    46.0,
+    37.5
+   ]
+  },
+  {
+   "id": "servo_cap",
+   "name": "Wrist servo cap",
+   "category": "printed",
+   "link": "upper_arm",
+   "step": 8,
+   "explode": [
+    -40,
+    270,
+    -140
+   ],
+   "mass": 14,
+   "desc": "Cover for the wrist servo.",
+   "modelled": false,
+   "center": [
+    -23.2,
+    260.2,
+    -0.4
+   ],
+   "size": [
+    40.4,
+    41.0,
+    35.4
+   ]
+  },
+  {
+   "id": "neck_bracket",
+   "name": "Neck U bracket",
+   "category": "printed",
+   "link": "neck",
+   "step": 9,
+   "explode": [
+    -20,
+    315,
+    -70
+   ],
+   "mass": 18,
+   "desc": "Joins the wrist pitch horn to the neck.",
+   "modelled": false,
+   "center": [
+    -15.9,
+    269.9,
+    -0.1
+   ],
+   "size": [
+    34.1,
+    34.6,
+    41.0
+   ]
+  },
+  {
+   "id": "neck",
+   "name": "Neck",
+   "category": "printed",
+   "link": "neck",
+   "step": 9,
+   "explode": [
+    -20,
+    325,
+    70
+   ],
+   "mass": 22,
+   "desc": "Neck shell.",
+   "modelled": false,
+   "center": [
+    0.3,
+    287.6,
+    -0.1
+   ],
+   "size": [
+    42.7,
+    43.6,
+    41.0
+   ]
+  },
+  {
+   "id": "servo5",
+   "name": "Servo 5: head roll (STS3215)",
+   "category": "actuator",
+   "link": "head",
+   "step": 10,
+   "explode": [
+    0,
+    385,
+    0
+   ],
+   "mass": 55,
+   "desc": "Tilts the head sideways.",
+   "modelled": false,
+   "center": [
+    16.3,
+    324.0,
+    -1.8
+   ],
+   "size": [
+    54.3,
+    55.7,
+    25.3
+   ]
+  },
+  {
+   "id": "shade",
+   "name": "Head shade",
+   "category": "printed",
+   "link": "head",
+   "step": 10,
+   "explode": [
+    70,
+    340,
+    0
+   ],
+   "mass": 150,
+   "desc": "The lamp shade.",
+   "modelled": false,
+   "center": [
+    61.0,
+    285.3,
+    -2.3
+   ],
+   "size": [
+    159.8,
+    158.9,
+    158.6
+   ]
+  },
+  {
+   "id": "head_cover",
+   "name": "Light cover / mount",
+   "category": "printed",
+   "link": "head",
+   "step": 11,
+   "explode": [
+    300,
+    340,
+    0
+   ],
+   "mass": 12,
+   "desc": "Centre piece in front of the ring.",
+   "modelled": false,
+   "center": [
+    68.2,
+    281.5,
+    -2.0
+   ],
+   "size": [
+    23.4,
+    25.2,
+    32.9
+   ]
+  },
+  {
+   "id": "led_ring",
+   "name": "WS2812B 32 LED ring",
+   "category": "electronics",
+   "link": "head",
+   "step": 11,
+   "explode": [
+    180,
+    340,
+    0
+   ],
+   "mass": 22,
+   "desc": "Addressable RGB ring on SPI (header pin 19). Current capped in software.",
+   "modelled": false,
+   "center": [
+    74.8,
+    275.5,
+    -0.9
+   ],
+   "size": [
+    76.6,
+    82.8,
+    110.0
+   ]
+  },
+  {
+   "id": "camera",
+   "name": "USB camera board",
+   "category": "electronics",
+   "link": "head",
+   "step": 11,
+   "explode": [
+    235,
+    340,
+    0
+   ],
+   "mass": 12,
+   "desc": "UVC camera, 78\u00b0 field of view, in the middle of the ring.",
+   "modelled": true,
+   "center": [
+    82.4,
+    267.9,
+    0.0
+   ],
+   "size": [
+    16.8,
+    16.8,
+    70.0
+   ]
+  },
+  {
+   "id": "touch1",
+   "name": "Head touch pad 1 (TTP223)",
+   "category": "electronics",
+   "link": "head",
+   "step": 11,
+   "explode": [
+    170,
+    420,
+    -120
+   ],
+   "mass": 2,
+   "desc": "Capacitive petting sensor on the inside of the shade. Run at 3.3 V only.",
+   "modelled": true,
+   "center": [
+    113.5,
+    299.9,
+    49.5
+   ],
+   "size": [
+    17.0,
+    17.1,
+    8.4
+   ]
+  },
+  {
+   "id": "touch2",
+   "name": "Head touch pad 2 (TTP223)",
+   "category": "electronics",
+   "link": "head",
+   "step": 11,
+   "explode": [
+    170,
+    420,
+    -40
+   ],
+   "mass": 2,
+   "desc": "Capacitive petting sensor on the inside of the shade. Run at 3.3 V only.",
+   "modelled": true,
+   "center": [
+    128.7,
+    314.7,
+    18.9
+   ],
+   "size": [
+    13.6,
+    13.8,
+    11.0
+   ]
+  },
+  {
+   "id": "touch3",
+   "name": "Head touch pad 3 (TTP223)",
+   "category": "electronics",
+   "link": "head",
+   "step": 11,
+   "explode": [
+    170,
+    420,
+    40
+   ],
+   "mass": 2,
+   "desc": "Capacitive petting sensor on the inside of the shade. Run at 3.3 V only.",
+   "modelled": true,
+   "center": [
+    129.8,
+    315.7,
+    -19.3
+   ],
+   "size": [
+    13.6,
+    13.8,
+    11.0
+   ]
+  },
+  {
+   "id": "touch4",
+   "name": "Head touch pad 4 (TTP223)",
+   "category": "electronics",
+   "link": "head",
+   "step": 11,
+   "explode": [
+    170,
+    420,
+    120
+   ],
+   "mass": 2,
+   "desc": "Capacitive petting sensor on the inside of the shade. Run at 3.3 V only.",
+   "modelled": true,
+   "center": [
+    115.5,
+    301.8,
+    -52.5
+   ],
+   "size": [
+    17.0,
+    17.1,
+    8.4
+   ]
+  },
+  {
+   "id": "speaker_l",
+   "name": "Speaker 3 W (left)",
+   "category": "electronics",
+   "link": "base",
+   "step": 4,
+   "explode": [
+    0.0,
+    30,
+    304.5
+   ],
+   "mass": 18,
+   "desc": "Driven by the PAM8610.",
+   "modelled": true,
+   "center": [
+    -20.0,
+    25.8,
+    58.0
+   ],
+   "size": [
+    28.0,
+    16.5,
+    27.9
+   ]
+  },
+  {
+   "id": "speaker_r",
+   "name": "Speaker 3 W (right)",
+   "category": "electronics",
+   "link": "base",
+   "step": 4,
+   "explode": [
+    -159.5,
+    30,
+    275.5
+   ],
+   "mass": 18,
+   "desc": "Driven by the PAM8610.",
+   "modelled": true,
+   "center": [
+    -40.0,
+    25.8,
+    -44.0
+   ],
+   "size": [
+    28.0,
+    16.5,
+    27.9
+   ]
+  },
+  {
+   "id": "mic_voice",
+   "name": "USB microphone (voice)",
+   "category": "electronics",
+   "link": "base",
+   "step": 4,
+   "explode": [
+    246.5,
+    110,
+    -159.5
+   ],
+   "mass": 8,
+   "desc": "Jieli USB dual mic module with noise cancelling.",
+   "modelled": true,
+   "center": [
+    -46.0,
+    42.8,
+    30.0
+   ],
+   "size": [
+    36.0,
+    4.3,
+    16.0
+   ]
+  },
+  {
+   "id": "usb_audio",
+   "name": "USB audio adapter (mic + DAC)",
+   "category": "electronics",
+   "link": "base",
+   "step": 4,
+   "explode": [
+    246.5,
+    110,
+    43.5
+   ],
+   "mass": 14,
+   "desc": "C-Media adapter: sensing mic in, line out to the amplifier.",
+   "modelled": true,
+   "center": [
+    23.5,
+    32.5,
+    -60.0
+   ],
+   "size": [
+    41.0,
+    9.0,
+    18.0
+   ]
+  },
+  {
+   "id": "buck",
+   "name": "Buck converter 12 V to 5 V (MP2482)",
+   "category": "electronics",
+   "link": "base",
+   "step": 3,
+   "explode": [
+    -159.5,
+    105,
+    -275.5
+   ],
+   "mass": 9,
+   "desc": "Powers the Orange Pi, the LED ring and the fan.",
+   "modelled": true,
+   "center": [
+    34.0,
+    20.8,
+    28.0
+   ],
+   "size": [
+    30.0,
+    5.3,
+    26.0
+   ]
+  },
+  {
+   "id": "fan",
+   "name": "5 V fan",
+   "category": "electronics",
+   "link": "base",
+   "step": 4,
+   "explode": [
+    -87.0,
+    130,
+    232.0
+   ],
+   "mass": 9,
+   "desc": "Cools the computer.",
+   "modelled": true,
+   "center": [
+    -46.0,
+    44.0,
+    -32.0
+   ],
+   "size": [
+    30.0,
+    7.0,
+    30.0
+   ]
+  },
+  {
+   "id": "button_reset",
+   "name": "Reset button",
+   "category": "electronics",
+   "link": "base",
+   "step": 4,
+   "explode": [
+    304.5,
+    30,
+    -87.0
+   ],
+   "mass": 3,
+   "desc": "Hold 5 s for factory reset, header pin 37.",
+   "modelled": true,
+   "center": [
+    70.0,
+    46.0,
+    -22.0
+   ],
+   "size": [
+    7.0,
+    8.0,
+    7.0
+   ]
+  },
+  {
+   "id": "mute_switch",
+   "name": "Mic privacy switch",
+   "category": "electronics",
+   "link": "base",
+   "step": 4,
+   "explode": [
+    304.5,
+    30,
+    87.0
+   ],
+   "mass": 3,
+   "desc": "Slide switch, header pin 11. Mutes mic, camera and speaker.",
+   "modelled": true,
+   "center": [
+    68.0,
+    46.2,
+    24.0
+   ],
+   "size": [
+    7.0,
+    9.5,
+    13.0
+   ]
+  },
+  {
+   "id": "touch_ctrl",
+   "name": "MPR121 touch controller",
+   "category": "electronics",
+   "link": "base",
+   "step": 4,
+   "explode": [
+    130.5,
+    120,
+    246.5
+   ],
+   "mass": 4,
+   "desc": "12 electrode I\u00b2C controller (0x5A) for the base touch strip.",
+   "modelled": true,
+   "center": [
+    40.0,
+    19.2,
+    -34.0
+   ],
+   "size": [
+    21.0,
+    2.9,
+    33.0
+   ]
+  }
+ ]
+}

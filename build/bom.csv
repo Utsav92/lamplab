@@ -1,0 +1,41 @@
+id,name,category,assembly_step,est_mass_g,source,description
+base_shell,Base shell,printed,1,260,official CAD,3D printed body of the base with speaker grilles.
+base_cap,Base cap,printed,13,110,official CAD,Bottom lid of the base.
+servo1,Servo 1: base yaw (STS3215),actuator,2,55,official CAD,"Feetech STS3215 serial bus servo, about 30 kg·cm at 12 V, 4096 counts per turn."
+sbc,Orange Pi 4 Pro,electronics,3,75,official CAD,"Single board computer (4 or 6 GB). Runs the senses, the brain and the servo bus."
+servo_board,Bus Servo Adapter (A),electronics,3,18,official CAD,Waveshare USB to TTL servo bus board. Drives all five servos in a daisy chain.
+amp,PAM8610 stereo amplifier,electronics,3,15,official CAD,"Class D audio amplifier, fed from 12 V."
+dc_jack,12 V DC jack,electronics,4,6,official CAD,Barrel jack for the 12 V 5 A adapter.
+usb_c,USB-C socket,electronics,4,4,official CAD,Panel mounted USB-C.
+rj45,RJ45 extender,electronics,4,30,official CAD,Brings the Ethernet port to the outside of the base.
+button_user,User button,electronics,5,3,official CAD,"Primary 6 mm button, header pin 35."
+thrust_bearing,Thrust bearing AXK4565,bearing,6,25,official CAD,Carries the weight of the arm so the yaw servo only has to turn it.
+swivel,Swivel turntable,printed,6,90,official CAD,Turns about the base yaw axis and holds the shoulder servo.
+servo2,Servo 2: shoulder (STS3215),actuator,7,55,official CAD,Shoulder pitch.
+bearing_shoulder,Shoulder bearings 6804 ×2,bearing,7,36,official CAD,20×32×7 mm ball bearings either side of the shoulder.
+lower_arm,Lower arm,printed,7,85,official CAD,"First arm link, shoulder to elbow."
+servo3,Servo 3: elbow (STS3215),actuator,8,55,official CAD,Elbow pitch.
+bearing_elbow,Elbow bearings 6804 ×2,bearing,8,36,official CAD,20×32×7 mm ball bearings either side of the elbow.
+upper_arm,Upper arm,printed,8,80,official CAD,"Second arm link, elbow to wrist."
+servo4,Servo 4: wrist pitch (STS3215),actuator,9,55,official CAD,Nods the head.
+servo_cap,Wrist servo cap,printed,9,14,official CAD,Cover for the wrist servo.
+neck_bracket,Neck U bracket,printed,10,18,official CAD,Joins the wrist pitch horn to the neck.
+neck,Neck,printed,10,22,official CAD,Neck shell.
+servo5,Servo 5: head roll (STS3215),actuator,11,55,official CAD,Tilts the head sideways.
+shade,Head shade,printed,11,150,official CAD,The lamp shade.
+head_cover,Light cover / mount,printed,12,12,official CAD,Centre piece in front of the ring.
+led_ring,WS2812B 32 LED ring,electronics,12,22,official CAD,Addressable RGB ring on SPI (header pin 19). Current capped in software.
+camera,USB camera board,electronics,12,12,modelled placeholder,"UVC camera, 78° field of view, in the middle of the ring."
+touch1,Head touch pad 1 (TTP223),electronics,12,2,modelled placeholder,Capacitive petting sensor on the inside of the shade. Run at 3.3 V only.
+touch2,Head touch pad 2 (TTP223),electronics,12,2,modelled placeholder,Capacitive petting sensor on the inside of the shade. Run at 3.3 V only.
+touch3,Head touch pad 3 (TTP223),electronics,12,2,modelled placeholder,Capacitive petting sensor on the inside of the shade. Run at 3.3 V only.
+touch4,Head touch pad 4 (TTP223),electronics,12,2,modelled placeholder,Capacitive petting sensor on the inside of the shade. Run at 3.3 V only.
+speaker_l,Speaker 3 W (left),electronics,5,18,modelled placeholder,Driven by the PAM8610.
+speaker_r,Speaker 3 W (right),electronics,5,18,modelled placeholder,Driven by the PAM8610.
+mic_voice,USB microphone (voice),electronics,5,8,modelled placeholder,Jieli USB dual mic module with noise cancelling.
+usb_audio,USB audio adapter (mic + DAC),electronics,5,14,modelled placeholder,"C-Media adapter: sensing mic in, line out to the amplifier."
+buck,Buck converter 12 V to 5 V (MP2482),electronics,4,9,modelled placeholder,"Powers the Orange Pi, the LED ring and the fan."
+fan,5 V fan,electronics,5,9,modelled placeholder,Cools the computer.
+button_reset,Reset button,electronics,5,3,modelled placeholder,"Hold 5 s for factory reset, header pin 37."
+mute_switch,Mic privacy switch,electronics,5,3,modelled placeholder,"Slide switch, header pin 11. Mutes mic, camera and speaker."
+touch_ctrl,MPR121 touch controller,electronics,5,4,modelled placeholder,12 electrode I²C controller (0x5A) for the base touch strip.

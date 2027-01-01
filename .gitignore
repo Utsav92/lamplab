@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.DS_Store
+*.log
+build/.phone_code
+build/music/
+build/LampLab_complete.step
+film/out/
+film/assets/
+film/render_win.sh
+film/LampFilm/*
+!film/LampFilm/LampFilm.uproject
+!film/LampFilm/Source/
+!film/LampFilm/Config/

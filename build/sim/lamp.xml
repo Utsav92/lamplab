@@ -1,0 +1,243 @@
+<mujoco model="lamplab">
+<compiler angle="radian" meshdir="meshes" autolimits="true"/>
+<option timestep="0.004" integrator="implicitfast"/>
+<visual><global offwidth="1600" offheight="1200"/><headlight ambient="0.35 0.35 0.35" diffuse="0.4 0.4 0.4"/></visual>
+<default><default class="visual"><geom type="mesh" contype="0" conaffinity="0" group="1" mass="0"/></default>
+<default class="hit"><geom contype="1" conaffinity="1" group="3" rgba="1 0 0 0.3" mass="0"/></default></default>
+<asset>
+<mesh name="base_shell_0" file="base_shell_0.stl" inertia="shell"/>
+<mesh name="base_cap_0" file="base_cap_0.stl" inertia="shell"/>
+<mesh name="servo1_0" file="servo1_0.stl" inertia="shell"/>
+<mesh name="servo1_1" file="servo1_1.stl" inertia="shell"/>
+<mesh name="sbc_0" file="sbc_0.stl" inertia="shell"/>
+<mesh name="sbc_1" file="sbc_1.stl" inertia="shell"/>
+<mesh name="sbc_2" file="sbc_2.stl" inertia="shell"/>
+<mesh name="sbc_3" file="sbc_3.stl" inertia="shell"/>
+<mesh name="sbc_4" file="sbc_4.stl" inertia="shell"/>
+<mesh name="sbc_5" file="sbc_5.stl" inertia="shell"/>
+<mesh name="sbc_6" file="sbc_6.stl" inertia="shell"/>
+<mesh name="sbc_7" file="sbc_7.stl" inertia="shell"/>
+<mesh name="sbc_8" file="sbc_8.stl" inertia="shell"/>
+<mesh name="servo_board_0" file="servo_board_0.stl" inertia="shell"/>
+<mesh name="servo_board_1" file="servo_board_1.stl" inertia="shell"/>
+<mesh name="servo_board_2" file="servo_board_2.stl" inertia="shell"/>
+<mesh name="servo_board_3" file="servo_board_3.stl" inertia="shell"/>
+<mesh name="servo_board_4" file="servo_board_4.stl" inertia="shell"/>
+<mesh name="servo_board_5" file="servo_board_5.stl" inertia="shell"/>
+<mesh name="servo_board_6" file="servo_board_6.stl" inertia="shell"/>
+<mesh name="servo_board_7" file="servo_board_7.stl" inertia="shell"/>
+<mesh name="servo_board_8" file="servo_board_8.stl" inertia="shell"/>
+<mesh name="servo_board_9" file="servo_board_9.stl" inertia="shell"/>
+<mesh name="servo_board_10" file="servo_board_10.stl" inertia="shell"/>
+<mesh name="servo_board_11" file="servo_board_11.stl" inertia="shell"/>
+<mesh name="servo_board_12" file="servo_board_12.stl" inertia="shell"/>
+<mesh name="servo_board_13" file="servo_board_13.stl" inertia="shell"/>
+<mesh name="servo_board_14" file="servo_board_14.stl" inertia="shell"/>
+<mesh name="servo_board_15" file="servo_board_15.stl" inertia="shell"/>
+<mesh name="servo_board_16" file="servo_board_16.stl" inertia="shell"/>
+<mesh name="servo_board_17" file="servo_board_17.stl" inertia="shell"/>
+<mesh name="servo_board_18" file="servo_board_18.stl" inertia="shell"/>
+<mesh name="amp_0" file="amp_0.stl" inertia="shell"/>
+<mesh name="amp_1" file="amp_1.stl" inertia="shell"/>
+<mesh name="dc_jack_0" file="dc_jack_0.stl" inertia="shell"/>
+<mesh name="usb_c_0" file="usb_c_0.stl" inertia="shell"/>
+<mesh name="usb_c_1" file="usb_c_1.stl" inertia="shell"/>
+<mesh name="rj45_0" file="rj45_0.stl" inertia="shell"/>
+<mesh name="rj45_1" file="rj45_1.stl" inertia="shell"/>
+<mesh name="rj45_2" file="rj45_2.stl" inertia="shell"/>
+<mesh name="button_user_0" file="button_user_0.stl" inertia="shell"/>
+<mesh name="button_user_1" file="button_user_1.stl" inertia="shell"/>
+<mesh name="thrust_bearing_0" file="thrust_bearing_0.stl" inertia="shell"/>
+<mesh name="swivel_0" file="swivel_0.stl" inertia="shell"/>
+<mesh name="servo2_0" file="servo2_0.stl" inertia="shell"/>
+<mesh name="servo2_1" file="servo2_1.stl" inertia="shell"/>
+<mesh name="bearing_shoulder_0" file="bearing_shoulder_0.stl" inertia="shell"/>
+<mesh name="lower_arm_0" file="lower_arm_0.stl" inertia="shell"/>
+<mesh name="servo3_0" file="servo3_0.stl" inertia="shell"/>
+<mesh name="servo3_1" file="servo3_1.stl" inertia="shell"/>
+<mesh name="bearing_elbow_0" file="bearing_elbow_0.stl" inertia="shell"/>
+<mesh name="upper_arm_0" file="upper_arm_0.stl" inertia="shell"/>
+<mesh name="servo4_0" file="servo4_0.stl" inertia="shell"/>
+<mesh name="servo4_1" file="servo4_1.stl" inertia="shell"/>
+<mesh name="servo_cap_0" file="servo_cap_0.stl" inertia="shell"/>
+<mesh name="neck_bracket_0" file="neck_bracket_0.stl" inertia="shell"/>
+<mesh name="neck_0" file="neck_0.stl" inertia="shell"/>
+<mesh name="servo5_0" file="servo5_0.stl" inertia="shell"/>
+<mesh name="servo5_1" file="servo5_1.stl" inertia="shell"/>
+<mesh name="shade_0" file="shade_0.stl" inertia="shell"/>
+<mesh name="head_cover_0" file="head_cover_0.stl" inertia="shell"/>
+<mesh name="led_ring_0" file="led_ring_0.stl" inertia="shell"/>
+<mesh name="led_ring_1" file="led_ring_1.stl" inertia="shell"/>
+<mesh name="camera_0" file="camera_0.stl" inertia="shell"/>
+<mesh name="camera_1" file="camera_1.stl" inertia="shell"/>
+<mesh name="camera_2" file="camera_2.stl" inertia="shell"/>
+<mesh name="touch1_0" file="touch1_0.stl" inertia="shell"/>
+<mesh name="touch1_1" file="touch1_1.stl" inertia="shell"/>
+<mesh name="touch2_0" file="touch2_0.stl" inertia="shell"/>
+<mesh name="touch2_1" file="touch2_1.stl" inertia="shell"/>
+<mesh name="touch3_0" file="touch3_0.stl" inertia="shell"/>
+<mesh name="touch3_1" file="touch3_1.stl" inertia="shell"/>
+<mesh name="touch4_0" file="touch4_0.stl" inertia="shell"/>
+<mesh name="touch4_1" file="touch4_1.stl" inertia="shell"/>
+<mesh name="speaker_l_0" file="speaker_l_0.stl" inertia="shell"/>
+<mesh name="speaker_l_1" file="speaker_l_1.stl" inertia="shell"/>
+<mesh name="speaker_r_0" file="speaker_r_0.stl" inertia="shell"/>
+<mesh name="speaker_r_1" file="speaker_r_1.stl" inertia="shell"/>
+<mesh name="mic_voice_0" file="mic_voice_0.stl" inertia="shell"/>
+<mesh name="mic_voice_1" file="mic_voice_1.stl" inertia="shell"/>
+<mesh name="usb_audio_0" file="usb_audio_0.stl" inertia="shell"/>
+<mesh name="usb_audio_1" file="usb_audio_1.stl" inertia="shell"/>
+<mesh name="buck_0" file="buck_0.stl" inertia="shell"/>
+<mesh name="buck_1" file="buck_1.stl" inertia="shell"/>
+<mesh name="buck_2" file="buck_2.stl" inertia="shell"/>
+<mesh name="fan_0" file="fan_0.stl" inertia="shell"/>
+<mesh name="button_reset_0" file="button_reset_0.stl" inertia="shell"/>
+<mesh name="button_reset_1" file="button_reset_1.stl" inertia="shell"/>
+<mesh name="mute_switch_0" file="mute_switch_0.stl" inertia="shell"/>
+<mesh name="mute_switch_1" file="mute_switch_1.stl" inertia="shell"/>
+<mesh name="touch_ctrl_0" file="touch_ctrl_0.stl" inertia="shell"/>
+<mesh name="touch_ctrl_1" file="touch_ctrl_1.stl" inertia="shell"/>
+<texture name="grid" type="2d" builtin="checker" rgb1="0.19 0.2 0.23" rgb2="0.23 0.24 0.27" width="300" height="300"/>
+<material name="floor" texture="grid" texrepeat="8 8" texuniform="true"/>
+</asset>
+<worldbody>
+<light pos="0.4 -0.6 1.2" dir="-0.3 0.4 -1" diffuse="0.6 0.6 0.6"/>
+<geom name="floor" type="plane" size="1.2 1.2 0.05" material="floor" contype="1" conaffinity="1"/>
+<body name="target" mocap="true" pos="0.4 0 0.1"><geom type="sphere" size="0.022" rgba="1 0.45 0.1 1" contype="0" conaffinity="0"/></body>
+<body name="base" quat="0.70710678 0.70710678 0 0">
+<geom class="visual" name="v_base_shell_0" mesh="base_shell_0" rgba="0.86 0.87 0.89 1"/>
+<geom class="visual" name="v_base_cap_0" mesh="base_cap_0" rgba="0.86 0.87 0.89 1"/>
+<geom class="visual" name="v_servo1_0" mesh="servo1_0" rgba="0.05 0.05 0.05 1"/>
+<geom class="visual" name="v_servo1_1" mesh="servo1_1" rgba="0.913 0.913 0.922 1"/>
+<geom class="visual" name="v_sbc_0" mesh="sbc_0" rgba="0 0 0 1"/>
+<geom class="visual" name="v_sbc_1" mesh="sbc_1" rgba="0.01 0.01 0.01 1"/>
+<geom class="visual" name="v_sbc_2" mesh="sbc_2" rgba="0.044 0.12 0.456 1"/>
+<geom class="visual" name="v_sbc_3" mesh="sbc_3" rgba="0.1 0.1 0.1 1"/>
+<geom class="visual" name="v_sbc_4" mesh="sbc_4" rgba="0.1 0.22 0.5 1"/>
+<geom class="visual" name="v_sbc_5" mesh="sbc_5" rgba="0.521 0.521 0.521 1"/>
+<geom class="visual" name="v_sbc_6" mesh="sbc_6" rgba="0.591 0.638 0.855 1"/>
+<geom class="visual" name="v_sbc_7" mesh="sbc_7" rgba="0.638 0.638 0.638 1"/>
+<geom class="visual" name="v_sbc_8" mesh="sbc_8" rgba="1 1 1 1"/>
+<geom class="visual" name="v_servo_board_0" mesh="servo_board_0" rgba="0 0 0 1"/>
+<geom class="visual" name="v_servo_board_1" mesh="servo_board_1" rgba="0 0.216 0 1"/>
+<geom class="visual" name="v_servo_board_2" mesh="servo_board_2" rgba="0 0.402 0 1"/>
+<geom class="visual" name="v_servo_board_3" mesh="servo_board_3" rgba="0.011 0.011 0.011 1"/>
+<geom class="visual" name="v_servo_board_4" mesh="servo_board_4" rgba="0.032 0.036 0.056 1"/>
+<geom class="visual" name="v_servo_board_5" mesh="servo_board_5" rgba="0.033 0.033 0.033 1"/>
+<geom class="visual" name="v_servo_board_6" mesh="servo_board_6" rgba="0.04 0.04 0.05 1"/>
+<geom class="visual" name="v_servo_board_7" mesh="servo_board_7" rgba="0.352 0.352 0.371 1"/>
+<geom class="visual" name="v_servo_board_8" mesh="servo_board_8" rgba="0.521 0.521 0.521 1"/>
+<geom class="visual" name="v_servo_board_9" mesh="servo_board_9" rgba="0.527 0.527 0.527 1"/>
+<geom class="visual" name="v_servo_board_10" mesh="servo_board_10" rgba="0.546 0.624 0.61 1"/>
+<geom class="visual" name="v_servo_board_11" mesh="servo_board_11" rgba="0.552 0.552 0.552 1"/>
+<geom class="visual" name="v_servo_board_12" mesh="servo_board_12" rgba="0.571 0.283 0.012 1"/>
+<geom class="visual" name="v_servo_board_13" mesh="servo_board_13" rgba="0.578 0.578 0.578 1"/>
+<geom class="visual" name="v_servo_board_14" mesh="servo_board_14" rgba="0.584 0.584 0.584 1"/>
+<geom class="visual" name="v_servo_board_15" mesh="servo_board_15" rgba="0.604 0.604 0.604 1"/>
+<geom class="visual" name="v_servo_board_16" mesh="servo_board_16" rgba="0.687 0 0 1"/>
+<geom class="visual" name="v_servo_board_17" mesh="servo_board_17" rgba="0.784 0.831 0.847 1"/>
+<geom class="visual" name="v_servo_board_18" mesh="servo_board_18" rgba="1 1 1 1"/>
+<geom class="visual" name="v_amp_0" mesh="amp_0" rgba="0.55 0.08 0.08 1"/>
+<geom class="visual" name="v_amp_1" mesh="amp_1" rgba="1 1 1 1"/>
+<geom class="visual" name="v_dc_jack_0" mesh="dc_jack_0" rgba="0.352 0.352 0.352 1"/>
+<geom class="visual" name="v_usb_c_0" mesh="usb_c_0" rgba="0.12 0.13 0.15 1"/>
+<geom class="visual" name="v_usb_c_1" mesh="usb_c_1" rgba="1 1 1 1"/>
+<geom class="visual" name="v_rj45_0" mesh="rj45_0" rgba="0.01 0.01 0.01 1"/>
+<geom class="visual" name="v_rj45_1" mesh="rj45_1" rgba="0.552 0.558 0.552 1"/>
+<geom class="visual" name="v_rj45_2" mesh="rj45_2" rgba="0.597 0.597 0.597 1"/>
+<geom class="visual" name="v_button_user_0" mesh="button_user_0" rgba="0.12 0.13 0.15 1"/>
+<geom class="visual" name="v_button_user_1" mesh="button_user_1" rgba="0.93 0.55 0.2 1"/>
+<geom class="visual" name="v_thrust_bearing_0" mesh="thrust_bearing_0" rgba="0.62 0.65 0.68 1"/>
+<geom class="visual" name="v_speaker_l_0" mesh="speaker_l_0" rgba="0.05 0.05 0.06 1"/>
+<geom class="visual" name="v_speaker_l_1" mesh="speaker_l_1" rgba="0.7 0.72 0.75 1"/>
+<geom class="visual" name="v_speaker_r_0" mesh="speaker_r_0" rgba="0.05 0.05 0.06 1"/>
+<geom class="visual" name="v_speaker_r_1" mesh="speaker_r_1" rgba="0.7 0.72 0.75 1"/>
+<geom class="visual" name="v_mic_voice_0" mesh="mic_voice_0" rgba="0.05 0.4 0.2 1"/>
+<geom class="visual" name="v_mic_voice_1" mesh="mic_voice_1" rgba="0.7 0.72 0.75 1"/>
+<geom class="visual" name="v_usb_audio_0" mesh="usb_audio_0" rgba="0.05 0.05 0.06 1"/>
+<geom class="visual" name="v_usb_audio_1" mesh="usb_audio_1" rgba="0.7 0.72 0.75 1"/>
+<geom class="visual" name="v_buck_0" mesh="buck_0" rgba="0.05 0.12 0.45 1"/>
+<geom class="visual" name="v_buck_1" mesh="buck_1" rgba="0.3 0.3 0.32 1"/>
+<geom class="visual" name="v_buck_2" mesh="buck_2" rgba="0.7 0.72 0.75 1"/>
+<geom class="visual" name="v_fan_0" mesh="fan_0" rgba="0.05 0.05 0.06 1"/>
+<geom class="visual" name="v_button_reset_0" mesh="button_reset_0" rgba="0.05 0.05 0.06 1"/>
+<geom class="visual" name="v_button_reset_1" mesh="button_reset_1" rgba="0.7 0.72 0.75 1"/>
+<geom class="visual" name="v_mute_switch_0" mesh="mute_switch_0" rgba="0.05 0.05 0.06 1"/>
+<geom class="visual" name="v_mute_switch_1" mesh="mute_switch_1" rgba="0.7 0.72 0.75 1"/>
+<geom class="visual" name="v_touch_ctrl_0" mesh="touch_ctrl_0" rgba="0.02 0.25 0.14 1"/>
+<geom class="visual" name="v_touch_ctrl_1" mesh="touch_ctrl_1" rgba="0.05 0.05 0.06 1"/>
+<geom class="hit" name="c_base" type="cylinder" size="0.094 0.03" pos="0 0.03 0" quat="0.707107 0.707107 0 0"/>
+<body name="swivel" pos="0.0003 0.0495 0" quat="0.707107 0.000300003 0.707107 0.000300003">
+<inertial pos="0.000221778 0.0366649 -0.00027402" mass="0.181" fullinertia="0.000102414 0.000111944 0.000110704 6.30889e-08 -3.45059e-10 5.00192e-08"/>
+<joint name="base_yaw" type="hinge" axis="0 -1 0" ref="0" range="-2.6179939 2.6179939" damping="0.12" armature="0.012" frictionloss="0.02"/>
+<geom class="visual" name="v_swivel_0" mesh="swivel_0" rgba="0.86 0.87 0.89 1"/>
+<geom class="visual" name="v_servo2_0" mesh="servo2_0" rgba="0.01 0.01 0.01 1"/>
+<geom class="visual" name="v_servo2_1" mesh="servo2_1" rgba="0.913 0.913 0.922 1"/>
+<geom class="visual" name="v_bearing_shoulder_0" mesh="bearing_shoulder_0" rgba="0.62 0.65 0.68 1"/>
+<body name="lower_arm" pos="0 0.0471 0" quat="0.927306 -0.374303 -0.000300002 -0.000400003">
+<inertial pos="9.5459e-05 0.0691693 0.000304412" mass="0.085" fullinertia="0.000262475 4.57469e-05 0.000273293 0 0 0"/>
+<joint name="base_pitch" type="hinge" axis="1 0 0" ref="0.86393798" range="-1.5707963 1.5707963" damping="0.12" armature="0.012" frictionloss="0.02"/>
+<geom class="visual" name="v_lower_arm_0" mesh="lower_arm_0" rgba="0.86 0.87 0.89 1"/>
+<geom class="hit" name="c_lower_arm" type="capsule" size="0.016" fromto="0 0.03014 -1.73472e-18 -1.35525e-20 0.10686 -2.08167e-17"/>
+<body name="upper_arm" pos="0 0.137 0" quat="0.708105 0.706105 -0.000400003 0.00200001">
+<inertial pos="0.000431282 0.0469823 0.00115343" mass="0.24" fullinertia="0.000468827 6.48724e-05 0.000482413 -1.87463e-06 -5.56365e-08 -9.07937e-06"/>
+<joint name="elbow_pitch" type="hinge" axis="-1 0 0" ref="0.80459679" range="-1.5707963 1.5707963" damping="0.12" armature="0.012" frictionloss="0.02"/>
+<geom class="visual" name="v_servo3_0" mesh="servo3_0" rgba="0.01 0.01 0.01 1"/>
+<geom class="visual" name="v_servo3_1" mesh="servo3_1" rgba="0.913 0.913 0.922 1"/>
+<geom class="visual" name="v_bearing_elbow_0" mesh="bearing_elbow_0" rgba="0.62 0.65 0.68 1"/>
+<geom class="visual" name="v_upper_arm_0" mesh="upper_arm_0" rgba="0.86 0.87 0.89 1"/>
+<geom class="visual" name="v_servo4_0" mesh="servo4_0" rgba="0.01 0.01 0.01 1"/>
+<geom class="visual" name="v_servo4_1" mesh="servo4_1" rgba="0.913 0.913 0.922 1"/>
+<geom class="visual" name="v_servo_cap_0" mesh="servo_cap_0" rgba="0.86 0.87 0.89 1"/>
+<geom class="hit" name="c_upper_arm" type="capsule" size="0.016" fromto="1.0842e-19 0.021604 1.38778e-17 1.0842e-19 0.070704 -3.46945e-18"/>
+<body name="neck" pos="0 0.0982 0" quat="0.999972 -0.00489986 0.000599983 -0.00569984">
+<inertial pos="0.000364425 0.0235638 0.00106812" mass="0.04" fullinertia="1.27658e-05 7.74853e-06 1.63393e-05 2.51043e-08 -5.03628e-10 1.29753e-07"/>
+<joint name="wrist_pitch" type="hinge" axis="-1 0 0" ref="0" range="-1.7453293 1.7453293" damping="0.12" armature="0.012" frictionloss="0.02"/>
+<geom class="visual" name="v_neck_bracket_0" mesh="neck_bracket_0" rgba="0.86 0.87 0.89 1"/>
+<geom class="visual" name="v_neck_0" mesh="neck_0" rgba="0.86 0.87 0.89 1"/>
+<body name="head" pos="0 0.056 -0.0029" quat="0.700721 0.713422 0.00180005 0.00400012">
+<inertial pos="0.00217376 0.0246059 -0.024579" mass="0.259" fullinertia="0.000768902 0.000737822 0.000755108 2.38861e-06 -7.0506e-08 3.73662e-05"/>
+<joint name="wrist_roll" type="hinge" axis="0 0 1" ref="0" range="-1.7453293 1.7453293" damping="0.12" armature="0.012" frictionloss="0.02"/>
+<geom class="visual" name="v_servo5_0" mesh="servo5_0" rgba="0.05 0.05 0.05 1"/>
+<geom class="visual" name="v_servo5_1" mesh="servo5_1" rgba="0.913 0.913 0.922 1"/>
+<geom class="visual" name="v_shade_0" mesh="shade_0" rgba="0.86 0.87 0.89 1"/>
+<geom class="visual" name="v_head_cover_0" mesh="head_cover_0" rgba="0.86 0.87 0.89 1"/>
+<geom class="visual" name="v_led_ring_0" mesh="led_ring_0" rgba="0.002 0.002 0.002 1"/>
+<geom class="visual" name="v_led_ring_1" mesh="led_ring_1" rgba="0.12 0.13 0.15 1"/>
+<geom class="visual" name="v_camera_0" mesh="camera_0" rgba="0.05 0.05 0.06 1"/>
+<geom class="visual" name="v_camera_1" mesh="camera_1" rgba="0.1 0.2 0.45 1"/>
+<geom class="visual" name="v_camera_2" mesh="camera_2" rgba="0.9 0.88 0.8 1"/>
+<geom class="visual" name="v_touch1_0" mesh="touch1_0" rgba="0.05 0.05 0.06 1"/>
+<geom class="visual" name="v_touch1_1" mesh="touch1_1" rgba="0.6 0.05 0.05 1"/>
+<geom class="visual" name="v_touch2_0" mesh="touch2_0" rgba="0.05 0.05 0.06 1"/>
+<geom class="visual" name="v_touch2_1" mesh="touch2_1" rgba="0.6 0.05 0.05 1"/>
+<geom class="visual" name="v_touch3_0" mesh="touch3_0" rgba="0.05 0.05 0.06 1"/>
+<geom class="visual" name="v_touch3_1" mesh="touch3_1" rgba="0.6 0.05 0.05 1"/>
+<geom class="visual" name="v_touch4_0" mesh="touch4_0" rgba="0.05 0.05 0.06 1"/>
+<geom class="visual" name="v_touch4_1" mesh="touch4_1" rgba="0.6 0.05 0.05 1"/>
+<geom class="hit" name="c_head" type="sphere" size="0.068" pos="0.000943529 0.0287067 -0.0236044"/>
+<site name="beam" pos="0.000945762 0.0637045 -0.0239968" size="0.004" rgba="1 1 0 1" zaxis="6.38214e-05 0.999937 -0.0112113"/>
+<camera name="head_cam" pos="0.000947039 0.0837033 -0.024221" xyaxes="-0.999999 5.21361e-05 -0.00104257 0.00104192 -0.0112113 -0.999937" fovy="60"/>
+<light name="ring_light" pos="0.000947039 0.0837033 -0.024221" dir="6.38214e-05 0.999937 -0.0112113" cutoff="40" exponent="8" diffuse="1.0 0.85 0.55" specular="0 0 0"/>
+</body>
+</body>
+</body>
+</body>
+</body>
+</body>
+</worldbody>
+<contact>
+<exclude body1="base" body2="swivel"/>
+<exclude body1="base" body2="lower_arm"/>
+<exclude body1="lower_arm" body2="upper_arm"/>
+<exclude body1="upper_arm" body2="neck"/>
+<exclude body1="upper_arm" body2="head"/>
+</contact>
+<actuator>
+<position name="act_base_yaw" joint="base_yaw" kp="40" kv="1.2" ctrlrange="-2.6179939 2.6179939" forcerange="-2.9 2.9"/>
+<position name="act_base_pitch" joint="base_pitch" kp="40" kv="1.2" ctrlrange="-1.5707963 1.5707963" forcerange="-2.9 2.9"/>
+<position name="act_elbow_pitch" joint="elbow_pitch" kp="40" kv="1.2" ctrlrange="-1.5707963 1.5707963" forcerange="-2.9 2.9"/>
+<position name="act_wrist_pitch" joint="wrist_pitch" kp="40" kv="1.2" ctrlrange="-1.7453293 1.7453293" forcerange="-2.9 2.9"/>
+<position name="act_wrist_roll" joint="wrist_roll" kp="40" kv="1.2" ctrlrange="-1.7453293 1.7453293" forcerange="-2.9 2.9"/>
+</actuator>
+</mujoco>
