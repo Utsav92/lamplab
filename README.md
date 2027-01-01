@@ -121,11 +121,13 @@ copy of the licence in `vendor/LICENSE`. three.js (MIT) in `app/web/vendor`.
 `film/` makes `~/Desktop/RoboLamp_launch.mp4` (150 s, 1920x1080). The lamp's motion and light come from this simulator;
 the Unitree G1 (MuJoCo Menagerie, BSD-3) is keyframed choreography, not a walking controller. Recognising the robot,
 the dialogue and the home, air and agent events are scripted. Effects, titles and hologram cards are added after
-rendering. Furniture and textures are from Poly Haven (CC0).
+rendering. Furniture and textures are from Poly Haven (CC0). The film's voices are Kokoro-82M (Apache-2.0).
 
     cd film                                    # set UE_ROOT and MENAGERIE (MuJoCo Menagerie) if not in the default places
     ../.venv/bin/python get_assets.py          # once
     /Applications/Blender.app/Contents/MacOS/Blender -b -P blender_join.py
     ../.venv/bin/python choreo.py && ../.venv/bin/python scene.py
     # build LampFilm with Unreal 5.8, run import_ue.py in UnrealEditor-Cmd (-run=pythonscript)
-    ./render.sh $PWD/out/frames && ../.venv/bin/python sound.py && ../.venv/bin/python post.py
+    ./render.sh $PWD/out/frames
+    python revoice.py                          # Kokoro voices; needs mlx-audio, misaki[en] and espeak
+    ../.venv/bin/python sound.py && ../.venv/bin/python post.py

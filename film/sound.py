@@ -1,4 +1,4 @@
-"""The soundtrack, all made here: score, dance track, movie sound effects, and the two voices (macOS speech,
+"""The soundtrack, all made here: score, dance track, movie sound effects, and the two voices (Kokoro, via revoice.py;
 the robot's given a metallic edge). Effects follow the picture: cuts, steps, servo motion, events.
     ../.venv/bin/python sound.py   ->  out/soundtrack.wav
 """
